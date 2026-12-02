@@ -48,6 +48,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `<author>` metadata.
 
 ### Changed
+- `DA_TRON2B` / `DACH_TRON2B` / `DASF_TRON2B` / `DASF2_TRON2B` /
+  `DAM_TRON2B`: gripper link and jaw (fingertip) meshes replaced with the
+  new, lighter models; the USD `robot_base.usd` of each variant is
+  regenerated to match.
 - `<version>` bumped from `0.0.0` to `0.1.0` for first public release.
 - `package.xml`: enriched `<description>`, `<maintainer>`, and `<author>`
   metadata; ROS package name kept as `robot_description` for backwards
@@ -78,6 +82,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Issues.
 
 ### Fixed
+- `DACH_TRON2B`: `xml/robot_grasper.xml` adds collision geoms to the
+  gripper crank and bar links and excludes the crank-bar and bar-jaw
+  contact pairs, so a gripped object no longer slips out between the
+  base and the fingertips.
 - README "Model mass": `DA` / `DACH` totals include the fixed stand
   (`base_2_Link` column, 10 kg, and `base_3_Link` base plate, 20 kg),
   which made the dual-arm robot read as about 60 kg. A footnote now says
