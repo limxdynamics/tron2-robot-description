@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] — 2026-12-03
+
 ### Added
 - `README.md` / `README_zh-CN.md`: the Hugging Face badge now points to the
   `limxdynamics/tron2-robot-description` mirror, and a new badge opens the
@@ -117,7 +119,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Confirmation that the "factory-calibrated zero" description and the
   180° hip-yaw "knees-forward" note are cleared for public release.
 
-## [1.3.0] — TBD
+## [1.3.0] — 2026-08-21
 
 ### Added
 - `README.md` / `README_zh-CN.md`: new `DASF_TRON2A` and `DASF2_TRON2A`
@@ -169,6 +171,7 @@ First public release. Contents:
 - ROS 1 (catkin) and ROS 2 (ament_cmake) install rules via
   `package.xml` and `CMakeLists.txt`.
 
-[Unreleased]: https://github.com/limxdynamics/tron2-robot-description/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/limxdynamics/tron2-robot-description/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/limxdynamics/tron2-robot-description/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/limxdynamics/tron2-robot-description/compare/v1.2.0...v1.3.0
 [0.1.0]: https://github.com/limxdynamics/tron2-robot-description/releases/tag/v0.1.0
