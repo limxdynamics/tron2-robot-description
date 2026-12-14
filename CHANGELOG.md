@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- `SFYG` / `WFYG` (TRON2A and TRON2B): restore the `arm6_Link` inertia fix
+  from #3. The 1.4.0 entry says it was applied everywhere, but the model
+  sync in 29217cb wrote the old ~1.5e-3 kg·m² value back into 12 files:
+  the TRON2A `robot.urdf` and xacro, and the TRON2B `robot.urdf`,
+  `robot_rl.urdf`, xacro and MJCF. All URDF, xacro and MJCF files now carry
+  (7.6e-7, 7.6e-7, 1.4e-6) kg·m² again. The USD physics layers still need
+  to be re-exported with the corrected value.
+
 ## [1.4.0] — 2026-12-03
 
 ### Added
