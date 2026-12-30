@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `DACH_TRON2B`: `robot_grasper_wristcam` URDF / MJCF (short gripper with dual
+  wrist cameras) and the two `wrist_roll_*_Link_cam.STL` bracket meshes,
+  synced from develop.
+
 ### Fixed
 - `SFYG` / `WFYG` (TRON2A and TRON2B): restore the `arm6_Link` inertia fix
   from #3. The 1.4.0 entry says it was applied everywhere, but the model
