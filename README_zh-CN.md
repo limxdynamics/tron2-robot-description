@@ -55,7 +55,7 @@
 |---|---|---|
 | 型号数量 | 9 | 9 —— 型号相同 |
 | 提供的格式 | URDF · Xacro · MJCF · USD（`DASF2` 无 xacro） | URDF · MJCF · USD —— **无 xacro**，URDF/MJCF 直接编写 |
-| STL 网格 | 299 | 293 |
+| STL 网格 | 299 | 295 |
 | USD 文件 | 45 | 45 |
 | URDF 零位 | 实机出厂标定零位 | 膝盖前倾姿态（见 [关节零位约定](#关节零位约定joint-zero-convention)） |
 | 模型质量 | 见 [模型质量](#模型质量model-mass) | 见 [模型质量](#模型质量model-mass) |
