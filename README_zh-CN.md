@@ -170,6 +170,10 @@ python -c "import mujoco, sys; m = mujoco.MjModel.from_xml_path(sys.argv[1]); pr
 | `DAM_TRON2A` | `DACH` 式双臂 + 2 自由度头部，安装在 **直线升降轴**（`lift_Joint`，0–0.611 m）和 **四轮转向移动底盘**（`steering_{L,R}_{F,B}_Joint` + `wheel_{L,R}_{F,B}_Joint`，共 8 个关节）上；底盘几何来自 AgileX Ranger Air（见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)）。共 25 个执行器：手臂 14、头部 2、升降 1、转向 4、轮 4。 | `urdf/robot.urdf`、`urdf/robot_rl.urdf`、`xml/robot.xml`、`usd/`、`meshes/` |
 | `DASF2_TRON2A` | 两组 `SF` 式腿型前后拼接（`front_base_Link` 与 `back_base_Link` 经 `transition_middle_Link` 连接），并在前腿上方通过 `transition_upper_Link` 拼接 `DACH` 式上肢。 | `urdf/robot.urdf`、`xml/robot.xml`、`xml/default_pose.xml`（站立关键帧，仅 TRON2A） |
 
+**DACH 夹爪型号。** `DACH_TRON2A`（长夹爪）在 [`robot_grasper.urdf`](tron2a/DACH_TRON2A/urdf/robot_grasper.urdf) 中包含腕部相机坐标系。`DACH_TRON2B`（短夹爪）从左到右为[固定](tron2b/DACH_TRON2B/urdf/robot.urdf)、[可开合](tron2b/DACH_TRON2B/urdf/robot_grasper.urdf)、[可开合带腕部相机](tron2b/DACH_TRON2B/urdf/robot_grasper_wristcam.urdf)。MuJoCo 取图用 [`robot_grasper_wristcam.xml`](tron2b/DACH_TRON2B/xml/robot_grasper_wristcam.xml)。
+
+![DACH_TRON2B 夹爪对比，橙色为腕部相机和支架](docs/images/DACH_TRON2B_grippers.jpg)
+
 ## ROS 包（ROS packages）
 
 catkin / colcon 的包清单为 [`package.xml`](package.xml)。ROS 包名为 **`robot_description`**。通过提供的 [`CMakeLists.txt`](CMakeLists.txt) 将 `tron2a` / `tron2b` 资产树安装到工作空间的 share 目录。
