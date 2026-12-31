@@ -26,7 +26,7 @@ claims and for the CI license / provenance scans.
 | `DAM_TRON2A`   | 2 | ≥1 | 1 | 42 | 5 | DACH upper body on a lift stand and an AgileX Ranger Air mobile chassis. |
 | **TRON2A total** | 10 |  | 10 | **299** | **45** | 9 JPG in `docs/images/`. |
 | `DA_TRON2B`    | 1 | 0  | 1 | 23 | 5 | Dual arms + parallel grippers (TRON2B hardware rev). |
-| `DACH_TRON2B`  | 2 | 0  | 1 | 42 | 5 | Dual arms + 2-DoF head (TRON2B hardware rev). |
+| `DACH_TRON2B`  | 3 | 0  | 2 | 44 | 5 | Dual arms + 2-DoF head (TRON2B hardware rev); `robot_grasper_wristcam` model with short-gripper dual wrist cameras. |
 | `WF_TRON2B`    | 1 | 0  | 1 | 11 | 5 | Wheeled ankles (TRON2B hardware rev). |
 | `SF_TRON2B`    | 1 | 0  | 1 | 11 | 5 | Ankle-pitch feet (TRON2B hardware rev). |
 | `WFYG_TRON2B`  | 1 | 0  | 1 | 40 | 5 | WF + YG mast peripherals, updated 2B sensor kit. |
@@ -34,7 +34,7 @@ claims and for the CI license / provenance scans.
 | `DASF_TRON2B`  | 1 | 0  | 1 | 36 | 5 | Top-bottom combined humanoid (TRON2B hardware rev). |
 | `DASF2_TRON2B` | 1 | 0  | 1 | 48 | 5 | "Centaur" combined design (TRON2B hardware rev). |
 | `DAM_TRON2B`   | 2 | ≥1 | 1 | 42 | 5 | DACH upper body on a lift stand and an AgileX Ranger Air mobile chassis (TRON2B hardware rev). |
-| **TRON2B total** | 11 |  | 9 | **293** | **45** | No xacro sources shipped for this family (URDF/XML authored directly). |
+| **TRON2B total** | 12 |  | 10 | **295** | **45** | No xacro sources shipped for this family (URDF/XML authored directly). |
 | **Grand total** | 17 |  | 16 | **504** | **80** | |
 
 Counts are produced by:

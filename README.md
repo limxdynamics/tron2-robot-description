@@ -55,7 +55,7 @@ The table above shows the **TRON2A** family under `tron2a/`. `tron2b/` holds the
 |---|---|---|
 | Variants | 9 | 9 — same list |
 | Formats shipped | URDF · Xacro · MJCF · USD (`DASF2` has no xacro) | URDF · MJCF · USD — **no xacro**; URDF/MJCF are authored directly |
-| STL meshes | 299 | 293 |
+| STL meshes | 299 | 295 |
 | USD files | 45 | 45 |
 | URDF zero | real robot's factory-calibrated zero | knees-forward pose (see [Joint zero convention](#joint-zero-convention)) |
 | Model mass | see [Model mass](#model-mass) | see [Model mass](#model-mass) |
