@@ -170,6 +170,10 @@ Details specific to each variant that are not covered above. Paths are given for
 | `DAM_TRON2A` | `DACH`-style dual arms + 2-DoF head on a **prismatic lift** (`lift_Joint`, 0–0.611 m) and a **four-wheel-steering mobile chassis** (`steering_{L,R}_{F,B}_Joint` + `wheel_{L,R}_{F,B}_Joint`, 8 joints); chassis geometry from the AgileX Ranger Air (see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)). 25 actuators: 14 arm, 2 head, 1 lift, 4 steering, 4 wheel. | `urdf/robot.urdf`, `urdf/robot_rl.urdf`, `xml/robot.xml`, `usd/`, `meshes/` |
 | `DASF2_TRON2A` | Two `SF`-style leg pairs joined front-to-back (`front_base_Link` and `back_base_Link` via `transition_middle_Link`), with a `DACH`-style upper body on the front legs via `transition_upper_Link`. | `urdf/robot.urdf`, `xml/robot.xml`, `xml/default_pose.xml` (standing keyframe, TRON2A only) |
 
+**DACH gripper models.** `DACH_TRON2A` (long fingertips) includes wrist camera frames in [`robot_grasper.urdf`](tron2a/DACH_TRON2A/urdf/robot_grasper.urdf). `DACH_TRON2B` (short fingertips) is shown below with [fixed](tron2b/DACH_TRON2B/urdf/robot.urdf), [articulated](tron2b/DACH_TRON2B/urdf/robot_grasper.urdf) and [articulated with wrist cameras](tron2b/DACH_TRON2B/urdf/robot_grasper_wristcam.urdf) grippers, from left to right. For wrist images in MuJoCo, use [`robot_grasper_wristcam.xml`](tron2b/DACH_TRON2B/xml/robot_grasper_wristcam.xml).
+
+![DACH_TRON2B grippers with the wrist camera and bracket in orange](docs/images/DACH_TRON2B_grippers.jpg)
+
 ## ROS packages
 
 The catkin / colcon package manifest is [`package.xml`](package.xml). The ROS package name is **`robot_description`**. Install the `tron2a` / `tron2b` asset trees into your workspace share directory via the provided [`CMakeLists.txt`](CMakeLists.txt).

@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `README.md` / `README_zh-CN.md`: DACH gripper models paragraph and
+  `docs/images/DACH_TRON2B_grippers.jpg` comparing the fixed, articulated and
+  wrist-camera `DACH_TRON2B` grippers.
 - `DACH_TRON2B`: `robot_grasper_wristcam` URDF / MJCF (short gripper with dual
   wrist cameras) and the two `wrist_roll_*_Link_cam.STL` bracket meshes,
   synced from develop.
